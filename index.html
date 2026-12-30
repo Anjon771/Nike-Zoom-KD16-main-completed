@@ -1,141 +1,60 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nike Zoom</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;800&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a81368914c.js"></script>
-    <link rel="stylesheet" href="docs/style.css">
-    <link rel="stylesheet" href="docs/customized.css">
-    <link rel="icon" type="image/svg" sizes="32x32" href="images/favicon-32x32.svg">
-    <script src="docs/app.js"></script>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wet Paint | Do not touch</title>
+<meta name="description" content="A shoe page where one basketball shoe is painted six times as you scroll.">
+<link rel="icon" href="img/red.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gray-efefef flex justify-center">
- <!-- container -->
-  <div class="min-h-screen flex container justify-center items-center p-40 overflow-hidden">
-    <!-- card -->
-    <div class="w-860 flex justify-center card items-center">
-      <!-- shoebackground -->
-      <div class="shoebackground">
-        <!-- gradients -->
-        <div class="absolute w-full h-full left-0 top-0">
-          <!-- gradient x 5 -->
-          <div class="gradient first" color="red"></div>
-          <div class="gradient second" color="blue"></div>
-          <div class="gradient" color="green"></div>
-          <div class="gradient" color="orange"></div>
-          <div class="gradient" color="black"></div>
-          <div class="gradient" color="yellow"></div>
-        </div>
-        <!-- nike -->
-        <h1 class="absolute top-85 left-15 text-fs-111 nike font-extrabold uppercase leading-0.9 text-white opacity-10">nike</h1>
-        <!-- logo -->
-        <img src="./images/logo.png" alt="it's the Nike logo , it stands out boldly against the specific shoe background-color, immediately grabbing attention." class="absolute w-100 logo left-20 top-20">
-        <!-- share -->
-        <a href="#" class="share" aria-label="Share , share the product!"><i class="fas fa-share-alt leading-50"></i></a>
-        <!-- shoe x 4 -->
-        <img src="./images/red-nike.png" alt="A red and white basketball shoe on a red background." class="shoe show w-140%" color="red">
-        <img src="./images/blue-nike.png" alt="A blue and white basketball shoe on a blue background." class="shoe w-140%" color="blue">
-        <img src="./images/green-nike.png" alt="A green and white basketball shoe on a green background." class="shoe w-140%" color="green">
-        <img src="./images/orange-nike.png" alt="A orange and white basketball shoe on a orange background." class="shoe w-140%" color="orange">
-        <img src="./images/black-nike.png" alt="A black and white basketball shoe on a black background." class="shoe w-140%" color="black">
-        <img src="./images/yellow-nike.png" alt="A yellow and white basketball shoe on a yellow background." class="shoe w-140%" color="yellow">
-      </div>
-      <!-- info -->
-      <div class="w-1/2 bg-white z-1 py-35 info px-40 shadow-pboxy">
-        <!-- shoeName -->
-        <div class="pb-2.5 bottom-gray-border shoeName">
-          <div class="flex items-center">
-            <!-- big -->
-            <h1 class="mr-2.5 text-fs-20 font-bold big tracking-n2px text-gray-333 leading-none">Nike Zoom KD 16</h1>
-            <!-- new -->
-            <span class="new">new</span>
-          </div>
-          <!-- small -->
-          <h3 class="font-medium text-gray-444 small mt-1 capitalize">Basketball Shoes</h3>
-        </div>
-        <!-- description -->
-        <div class="bottom-gray-border py-2.5">
-          <!-- title -->
-          <h3 class="title">Product Info</h3>
-          <!-- text -->
-          <p class="text-gray-555 text-fs-11 text font-normal">The KD16 was built for his dominance and endless energy all game long with the latest innovation in Nike Air Zoom.</p>
-        </div>
-        <!-- color-container -->
-        <div class="py-2.5 bottom-gray-border">
-          <!-- title -->
-          <h3 class="title">Color</h3>
-          <!-- colors -->
-          <div class="py-2 flex items-center">
-            <!-- color x 5 -->
-            <button class="color active" primary="#f84848" color="red" aria-label="choose the red color"><span></span></button>
-            <button class="color" primary="#2175f5" color="blue" aria-label="choose the blue color"><span></span></button>
-            <button class="color" primary="#29b864" color="green" aria-label="choose the green color"><span></span></button>
-            <button class="color" primary="#ff5521" color="orange" aria-label="choose the orange color"><span></span></button>
-            <button class="color" primary="#444" color="black" aria-label="choose the red black"><span></span></button>
-            <button class="color" primary="#dbdb06" color="yellow" aria-label="choose the yellow color"><span></span></button>
-          </div>
-        </div>
-        <!-- size-containe -->
-        <div class="py-2.5 mb-2.5 bottom-gray-border">
-          <!-- title -->
-          <h3 class="title">size</h3>
-          <!-- sizes -->
-          <div class="py-2 flex items-center">
-            <!-- size x 5 -->
-            <button class="size" aria-label="choose the M8 size" ><span >M8</span></button>
-            <button class="size" aria-label="choose the M9 size"><span >M9</span></button>
-            <button class="size" aria-label="choose the 10 size"><span >10</span></button>
-            <button class="size" aria-label="choose the 11 size"><span >11</span></button>
-            <button class="size" aria-label="choose the 12 size"><span >12</span></button>
-          </div>
-        </div>
-        <!-- buy-price -->
-        <div class="flex pt-15 justify-between items-center">
-          <!-- buy -->
-          <a href="#" class="buy"><i class="fas fa-shopping-cart mr-0.5"></i>Add to card</a>
-          <!-- price -->
-          <div class="text-gray-333 price flex items-start">
-            <i class="fas fa-dollar-sign text-fs-14 mr-1px"></i>
-            <h1 class="text-fs-21 font-semibold leading-none">136.97</h1>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div id="bg-wrap">
-    <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
-    <defs>
-    <radialGradient id="Gradient1" cx="50%" cy="50%" fx="0.441602%" fy="50%" r=".5"><animate attributeName="fx" dur="34s" values="0%;3%;0%" repeatCount="indefinite"></animate><stop offset="0%" stop-color="rgba(255, 0, 255, 1)"></stop><stop offset="100%" stop-color="rgba(255, 0, 255, 0)"></stop></radialGradient>
-    <radialGradient id="Gradient2" cx="50%" cy="50%" fx="2.68147%" fy="50%" r=".5"><animate attributeName="fx" dur="23.5s" values="0%;3%;0%" repeatCount="indefinite"></animate><stop offset="0%" stop-color="rgba(255, 255, 0, 1)"></stop><stop offset="100%" stop-color="rgba(255, 255, 0, 0)"></stop></radialGradient>
-    <radialGradient id="Gradient3" cx="50%" cy="50%" fx="0.836536%" fy="50%" r=".5"><animate attributeName="fx" dur="21.5s" values="0%;3%;0%" repeatCount="indefinite"></animate><stop offset="0%" stop-color="rgba(0, 255, 255, 1)"></stop><stop offset="100%" stop-color="rgba(0, 255, 255, 0)"></stop></radialGradient>
-    <radialGradient id="Gradient4" cx="50%" cy="50%" fx="4.56417%" fy="50%" r=".5"><animate attributeName="fx" dur="23s" values="0%;5%;0%" repeatCount="indefinite"></animate><stop offset="0%" stop-color="rgba(0, 255, 0, 1)"></stop><stop offset="100%" stop-color="rgba(0, 255, 0, 0)"></stop></radialGradient>
-    <radialGradient id="Gradient5" cx="50%" cy="50%" fx="2.65405%" fy="50%" r=".5"><animate attributeName="fx" dur="24.5s" values="0%;5%;0%" repeatCount="indefinite"></animate><stop offset="0%" stop-color="rgba(0,0,255, 1)"></stop><stop offset="100%" stop-color="rgba(0,0,255, 0)"></stop></radialGradient>
-    <radialGradient id="Gradient6" cx="50%" cy="50%" fx="0.981338%" fy="50%" r=".5"><animate attributeName="fx" dur="25.5s" values="0%;5%;0%" repeatCount="indefinite"></animate><stop offset="0%" stop-color="rgba(255,0,0, 1)"></stop><stop offset="100%" stop-color="rgba(255,0,0, 0)"></stop></radialGradient>
-    </defs>
-    <!--<rect x="0" y="0" width="100%" height="100%" fill="url(#Gradient4)">
-    <animate attributeName="x" dur="20s" values="25%;0%;25%" repeatCount="indefinite" />
-    <animate attributeName="y" dur="21s" values="0%;25%;0%" repeatCount="indefinite" />
-    <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="17s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="0" y="0" width="100%" height="100%" fill="url(#Gradient5)">
-    <animate attributeName="x" dur="23s" values="0%;-25%;0%" repeatCount="indefinite" />
-    <animate attributeName="y" dur="24s" values="25%;-25%;25%" repeatCount="indefinite" />
-    <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="18s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="0" y="0" width="100%" height="100%" fill="url(#Gradient6)">
-    <animate attributeName="x" dur="25s" values="-25%;0%;-25%" repeatCount="indefinite" />
-    <animate attributeName="y" dur="26s" values="0%;-25%;0%" repeatCount="indefinite" />
-    <animateTransform attributeName="transform" type="rotate" from="360 50 50" to="0 50 50" dur="19s" repeatCount="indefinite"/>
-    </rect>-->
-    <rect x="13.744%" y="1.18473%" width="100%" height="100%" fill="url(#Gradient1)" transform="rotate(334.41 50 50)"><animate attributeName="x" dur="20s" values="25%;0%;25%" repeatCount="indefinite"></animate><animate attributeName="y" dur="21s" values="0%;25%;0%" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="7s" repeatCount="indefinite"></animateTransform></rect>
-    <rect x="-2.17916%" y="35.4267%" width="100%" height="100%" fill="url(#Gradient2)" transform="rotate(255.072 50 50)"><animate attributeName="x" dur="23s" values="-25%;0%;-25%" repeatCount="indefinite"></animate><animate attributeName="y" dur="24s" values="0%;50%;0%" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="12s" repeatCount="indefinite"></animateTransform>
-    </rect>
-    <rect x="9.00483%" y="14.5733%" width="100%" height="100%" fill="url(#Gradient3)" transform="rotate(139.903 50 50)"><animate attributeName="x" dur="25s" values="0%;25%;0%" repeatCount="indefinite"></animate><animate attributeName="y" dur="12s" values="0%;25%;0%" repeatCount="indefinite"></animate><animateTransform attributeName="transform" type="rotate" from="360 50 50" to="0 50 50" dur="9s" repeatCount="indefinite"></animateTransform>
-    </rect>
-    </svg>
-  </div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Wet Paint</a>
+  <nav aria-label="Main"><a href="#make">Paint</a><a href="#menu">Colours</a><a href="#about">The shoe</a><a href="#find">Fit</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="str" aria-hidden="true"><i style="background:#33333a"></i><i style="background:#1257d8"></i><i style="background:#12a02a"></i><i style="background:#e8cf0c"></i><i style="background:#ee7a12"></i><i style="background:#dc1a24"></i></div>
+  <h1><span><i>Do not</i></span> <span><i>touch</i></span></h1>
+  <div class="prod six"><img src="img/black.webp" alt="" width="936" height="432"><img src="img/blue.webp" alt="" width="936" height="432"><img src="img/green.webp" alt="" width="936" height="432"><img src="img/yellow.webp" alt="" width="936" height="432"><img src="img/orange.webp" alt="" width="936" height="432"><img src="img/red.webp" alt="A basketball shoe in six colours" width="936" height="432"></div>
+  <div class="say"><p>One good basketball shoe, six loud colours. The hard part is choosing.</p><a class="btn" href="#menu">See the colours</a></div>
+</div></section>
+
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="rr"><rect width="600" height="600" rx="40"/></clipPath><clipPath id="k0"><path class="cl" d="M-20-900H620V0V0Q614 0 610 70Q594 104 578 70Q574 0 568 0V0Q550 0 546 46Q530 80 514 46Q510 0 504 0V0Q486 0 482 34Q466 68 450 34Q446 0 440 0V0Q422 0 418 20Q402 54 386 20Q382 0 376 0V0Q358 0 354 110Q338 144 322 110Q318 0 312 0V0Q294 0 290 88Q274 122 258 88Q254 0 248 0V0Q230 0 226 52Q210 86 194 52Q190 0 184 0V0Q166 0 162 24Q146 58 130 24Q126 0 120 0V0Q102 0 98 18Q82 52 66 18Q62 0 56 0V0Q38 0 34 120Q18 154 2 120Q-2 0 -8 0H-20Z"/></clipPath><clipPath id="k1"><path class="cl" d="M-20-900H620V0V0Q614 0 610 110Q594 144 578 110Q574 0 568 0V0Q550 0 546 88Q530 122 514 88Q510 0 504 0V0Q486 0 482 52Q466 86 450 52Q446 0 440 0V0Q422 0 418 24Q402 58 386 24Q382 0 376 0V0Q358 0 354 18Q338 52 322 18Q318 0 312 0V0Q294 0 290 120Q274 154 258 120Q254 0 248 0V0Q230 0 226 70Q210 104 194 70Q190 0 184 0V0Q166 0 162 46Q146 80 130 46Q126 0 120 0V0Q102 0 98 34Q82 68 66 34Q62 0 56 0V0Q38 0 34 20Q18 54 2 20Q-2 0 -8 0H-20Z"/></clipPath><clipPath id="k2"><path class="cl" d="M-20-900H620V0V0Q614 0 610 18Q594 52 578 18Q574 0 568 0V0Q550 0 546 120Q530 154 514 120Q510 0 504 0V0Q486 0 482 70Q466 104 450 70Q446 0 440 0V0Q422 0 418 46Q402 80 386 46Q382 0 376 0V0Q358 0 354 34Q338 68 322 34Q318 0 312 0V0Q294 0 290 20Q274 54 258 20Q254 0 248 0V0Q230 0 226 110Q210 144 194 110Q190 0 184 0V0Q166 0 162 88Q146 122 130 88Q126 0 120 0V0Q102 0 98 52Q82 86 66 52Q62 0 56 0V0Q38 0 34 24Q18 58 2 24Q-2 0 -8 0H-20Z"/></clipPath><clipPath id="k3"><path class="cl" d="M-20-900H620V0V0Q614 0 610 34Q594 68 578 34Q574 0 568 0V0Q550 0 546 20Q530 54 514 20Q510 0 504 0V0Q486 0 482 110Q466 144 450 110Q446 0 440 0V0Q422 0 418 88Q402 122 386 88Q382 0 376 0V0Q358 0 354 52Q338 86 322 52Q318 0 312 0V0Q294 0 290 24Q274 58 258 24Q254 0 248 0V0Q230 0 226 18Q210 52 194 18Q190 0 184 0V0Q166 0 162 120Q146 154 130 120Q126 0 120 0V0Q102 0 98 70Q82 104 66 70Q62 0 56 0V0Q38 0 34 46Q18 80 2 46Q-2 0 -8 0H-20Z"/></clipPath><clipPath id="k4"><path class="cl" d="M-20-900H620V0V0Q614 0 610 52Q594 86 578 52Q574 0 568 0V0Q550 0 546 24Q530 58 514 24Q510 0 504 0V0Q486 0 482 18Q466 52 450 18Q446 0 440 0V0Q422 0 418 120Q402 154 386 120Q382 0 376 0V0Q358 0 354 70Q338 104 322 70Q318 0 312 0V0Q294 0 290 46Q274 80 258 46Q254 0 248 0V0Q230 0 226 34Q210 68 194 34Q190 0 184 0V0Q166 0 162 20Q146 54 130 20Q126 0 120 0V0Q102 0 98 110Q82 144 66 110Q62 0 56 0V0Q38 0 34 88Q18 122 2 88Q-2 0 -8 0H-20Z"/></clipPath><clipPath id="k5"><path class="cl" d="M-20-900H620V0V0Q614 0 610 70Q594 104 578 70Q574 0 568 0V0Q550 0 546 46Q530 80 514 46Q510 0 504 0V0Q486 0 482 34Q466 68 450 34Q446 0 440 0V0Q422 0 418 20Q402 54 386 20Q382 0 376 0V0Q358 0 354 110Q338 144 322 110Q318 0 312 0V0Q294 0 290 88Q274 122 258 88Q254 0 248 0V0Q230 0 226 52Q210 86 194 52Q190 0 184 0V0Q166 0 162 24Q146 58 130 24Q126 0 120 0V0Q102 0 98 18Q82 52 66 18Q62 0 56 0V0Q38 0 34 120Q18 154 2 120Q-2 0 -8 0H-20Z"/></clipPath></defs><g clip-path="url(#rr)"><rect width="600" height="600" fill="#fff"/><g clip-path="url(#k0)"><rect width="600" height="600" fill="#d9d9de"/><image href="img/black.webp" x="45" y="182" width="510" height="235"/></g><path class="ed" d="M-20-900H620V0V0Q614 0 610 70Q594 104 578 70Q574 0 568 0V0Q550 0 546 46Q530 80 514 46Q510 0 504 0V0Q486 0 482 34Q466 68 450 34Q446 0 440 0V0Q422 0 418 20Q402 54 386 20Q382 0 376 0V0Q358 0 354 110Q338 144 322 110Q318 0 312 0V0Q294 0 290 88Q274 122 258 88Q254 0 248 0V0Q230 0 226 52Q210 86 194 52Q190 0 184 0V0Q166 0 162 24Q146 58 130 24Q126 0 120 0V0Q102 0 98 18Q82 52 66 18Q62 0 56 0V0Q38 0 34 120Q18 154 2 120Q-2 0 -8 0H-20Z" fill="none" stroke="#33333a" stroke-width="16" stroke-linejoin="round"/><g clip-path="url(#k1)"><rect width="600" height="600" fill="#9fd0ff"/><image href="img/blue.webp" x="45" y="182" width="510" height="235"/></g><path class="ed" d="M-20-900H620V0V0Q614 0 610 110Q594 144 578 110Q574 0 568 0V0Q550 0 546 88Q530 122 514 88Q510 0 504 0V0Q486 0 482 52Q466 86 450 52Q446 0 440 0V0Q422 0 418 24Q402 58 386 24Q382 0 376 0V0Q358 0 354 18Q338 52 322 18Q318 0 312 0V0Q294 0 290 120Q274 154 258 120Q254 0 248 0V0Q230 0 226 70Q210 104 194 70Q190 0 184 0V0Q166 0 162 46Q146 80 130 46Q126 0 120 0V0Q102 0 98 34Q82 68 66 34Q62 0 56 0V0Q38 0 34 20Q18 54 2 20Q-2 0 -8 0H-20Z" fill="none" stroke="#1257d8" stroke-width="16" stroke-linejoin="round"/><g clip-path="url(#k2)"><rect width="600" height="600" fill="#a9ecb0"/><image href="img/green.webp" x="45" y="182" width="510" height="235"/></g><path class="ed" d="M-20-900H620V0V0Q614 0 610 18Q594 52 578 18Q574 0 568 0V0Q550 0 546 120Q530 154 514 120Q510 0 504 0V0Q486 0 482 70Q466 104 450 70Q446 0 440 0V0Q422 0 418 46Q402 80 386 46Q382 0 376 0V0Q358 0 354 34Q338 68 322 34Q318 0 312 0V0Q294 0 290 20Q274 54 258 20Q254 0 248 0V0Q230 0 226 110Q210 144 194 110Q190 0 184 0V0Q166 0 162 88Q146 122 130 88Q126 0 120 0V0Q102 0 98 52Q82 86 66 52Q62 0 56 0V0Q38 0 34 24Q18 58 2 24Q-2 0 -8 0H-20Z" fill="none" stroke="#12a02a" stroke-width="16" stroke-linejoin="round"/><g clip-path="url(#k3)"><rect width="600" height="600" fill="#fff08a"/><image href="img/yellow.webp" x="45" y="182" width="510" height="235"/></g><path class="ed" d="M-20-900H620V0V0Q614 0 610 34Q594 68 578 34Q574 0 568 0V0Q550 0 546 20Q530 54 514 20Q510 0 504 0V0Q486 0 482 110Q466 144 450 110Q446 0 440 0V0Q422 0 418 88Q402 122 386 88Q382 0 376 0V0Q358 0 354 52Q338 86 322 52Q318 0 312 0V0Q294 0 290 24Q274 58 258 24Q254 0 248 0V0Q230 0 226 18Q210 52 194 18Q190 0 184 0V0Q166 0 162 120Q146 154 130 120Q126 0 120 0V0Q102 0 98 70Q82 104 66 70Q62 0 56 0V0Q38 0 34 46Q18 80 2 46Q-2 0 -8 0H-20Z" fill="none" stroke="#e8cf0c" stroke-width="16" stroke-linejoin="round"/><g clip-path="url(#k4)"><rect width="600" height="600" fill="#ffc58a"/><image href="img/orange.webp" x="45" y="182" width="510" height="235"/></g><path class="ed" d="M-20-900H620V0V0Q614 0 610 52Q594 86 578 52Q574 0 568 0V0Q550 0 546 24Q530 58 514 24Q510 0 504 0V0Q486 0 482 18Q466 52 450 18Q446 0 440 0V0Q422 0 418 120Q402 154 386 120Q382 0 376 0V0Q358 0 354 70Q338 104 322 70Q318 0 312 0V0Q294 0 290 46Q274 80 258 46Q254 0 248 0V0Q230 0 226 34Q210 68 194 34Q190 0 184 0V0Q166 0 162 20Q146 54 130 20Q126 0 120 0V0Q102 0 98 110Q82 144 66 110Q62 0 56 0V0Q38 0 34 88Q18 122 2 88Q-2 0 -8 0H-20Z" fill="none" stroke="#ee7a12" stroke-width="16" stroke-linejoin="round"/><g clip-path="url(#k5)"><rect width="600" height="600" fill="#ffa3a8"/><image href="img/red.webp" x="45" y="182" width="510" height="235"/></g><path class="ed" d="M-20-900H620V0V0Q614 0 610 70Q594 104 578 70Q574 0 568 0V0Q550 0 546 46Q530 80 514 46Q510 0 504 0V0Q486 0 482 34Q466 68 450 34Q446 0 440 0V0Q422 0 418 20Q402 54 386 20Q382 0 376 0V0Q358 0 354 110Q338 144 322 110Q318 0 312 0V0Q294 0 290 88Q274 122 258 88Q254 0 248 0V0Q230 0 226 52Q210 86 194 52Q190 0 184 0V0Q166 0 162 24Q146 58 130 24Q126 0 120 0V0Q102 0 98 18Q82 52 66 18Q62 0 56 0V0Q38 0 34 120Q18 154 2 120Q-2 0 -8 0H-20Z" fill="none" stroke="#dc1a24" stroke-width="16" stroke-linejoin="round"/></g></svg></div>
+  <div><h2>Six coats</h2><ol id="steps">
+    <li><h3>Start with black</h3><p>Everybody does. It is fine. It is safe.</p></li>
+    <li><h3>Then you get brave</h3><p>Blue for the street, green for the grass.</p></li>
+    <li><h3>Then too brave</h3><p>Yellow. Orange. Your mother has a comment.</p></li>
+    <li><h3>Red</h3><p>It was always going to be red.</p></li>
+  </ol></div>
+</div></div></section>
+
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Same shoe, six moods</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
+
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Under the paint</h2><p class="rise">Low and wide, with a cushion the length of your foot and a strap of hard plastic so your ankle stays where you left it.</p><p class="rise">It is made for people who jump, stop, and jump again.</p></div>
+  <div class="pic2 rise"><img src="img/blue.webp" alt="A blue basketball shoe" width="936" height="432" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/green.webp" alt="A green basketball shoe" width="936" height="432" loading="lazy"></div>
+  <div><h2 class="rise">Your size, half up</h2><p class="rise">They run a little small. If you are between two sizes, take the bigger one. If the colour is wrong at home, bring them back dry.</p><p class="rise"><a class="btn" href="#menu">Pick a colour</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(26vw,420px)"><span style="--i:0">D</span><span style="--i:1">r</span><span style="--i:2">y</span><span style="--i:3"> </span><span style="--i:4">n</span><span style="--i:5">o</span><span style="--i:6">w</span></p><div class="wrap foot"><p>You touched it, did you not.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
